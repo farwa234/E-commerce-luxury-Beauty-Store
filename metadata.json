@@ -1,0 +1,6 @@
+{
+  "name": "Terracotta Luxe — Botanical Beauty & Fragrance",
+  "description": "Luxury editorial skincare, complexion beauty, and signature fragrances crafted for delivery across Pakistan with Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
